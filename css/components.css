@@ -44,7 +44,7 @@
 /* screens */
 .screen[hidden] { display: none }
 .screen .win:first-child { margin-top: 14px }
-.lede { font-size: 1.05rem; max-width: 62ch }
+.lede { font-size: 1.05rem }
 
 /* projects */
 .quests { display: grid; gap: 14px }
