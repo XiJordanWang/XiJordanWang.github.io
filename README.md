@@ -37,6 +37,7 @@ css/
   status.css            Status screen motion and the limit-break overlay
   menu.css              main-menu skin: backdrop, glass windows, highlight bars, key hints
   title.css             title screen (key visual, menu)
+  reunion.css           colour and font pass: royal blue, thin lines, Source Sans 3
 js/
   intro-gate.js         runs before paint: decides whether to show the title screen
   main.js               entry point, wires up every feature
@@ -45,7 +46,7 @@ js/
     router.js           hash router for the menu screens
   data/                 content: work history, assistant Q&A, MSc dates
   features/             one module per feature (status, quests, demos, title screen...)
-assets/img/             avatar, title hero, coding animations
+assets/img/             portrait, title picture, limit-break animation
 ```
 
 ## Run locally

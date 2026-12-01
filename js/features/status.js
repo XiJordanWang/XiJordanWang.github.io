@@ -95,6 +95,6 @@ export function initStatus(router) {
 
   limitBtn.addEventListener('click', openOverlay);
   overlay.addEventListener('click', closeOverlay);
-  addEventListener('keydown', (e) => { if (e.key === 'Escape') closeOverlay(); });
+  addEventListener('keydown', (e) => { if (e.key === 'Escape' && !overlay.hidden) { e.preventDefault(); closeOverlay(); } });
   router.onChange(animateScreen);
 }

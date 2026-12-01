@@ -27,15 +27,6 @@
 @keyframes charged { to { background-position: -200% 0 } }
 @keyframes blink { 50% { color: #fff } }
 @media (max-width: 760px) { .pic { width: 84px } }
-/* "now coding" mini window beside the status text */
-.lede-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 18px; align-items: start }
-.nowcoding { margin: 2px 0 0; width: 210px; border: 2px solid var(--frame); border-radius: 6px; overflow: hidden; background: #08100C; box-shadow: 0 0 0 2px #000 }
-.nowcoding img { display: block; width: 100%; height: auto; image-rendering: pixelated }
-.nowcoding figcaption { font: 400 .62rem var(--pixel); letter-spacing: .08em; color: var(--muted); padding: 3px 8px; background: #0B0D3A; display: flex; justify-content: space-between }
-.nowcoding figcaption b { color: var(--hp); font-weight: 400 }
-.nowcoding { width: 190px }
-@media (max-width: 1150px), (min-width: 861px) and (max-height: 700px) { .nowcoding { display: none } .lede-row { display: block } }
-@media (max-width: 860px) { .nowcoding { display: block; width: 100%; max-width: 360px } .lede-row { display: grid; grid-template-columns: 1fr } }
 /* limit break overlay */
 .lb { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; padding: 16px; background: rgba(5,6,15,.72); cursor: pointer }
 .lb[hidden] { display: none }

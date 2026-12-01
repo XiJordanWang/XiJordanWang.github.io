@@ -7,6 +7,7 @@ import { $, $$ } from '../core/env.js';
  *   Enter/Space  open the screen under the cursor
  *   →            step into the open screen's list (Quests, Quest log)
  *   ← / Esc      step back out to the menu
+ *   Esc          from the menu: back to Status, then back to the title screen
  *   1–6          jump straight to a screen
  *
  * Lists that take part are marked with [data-keynav] in the HTML.
@@ -60,7 +61,7 @@ export function initKeyboardNav(router) {
   const blocked = () => document.documentElement.classList.contains('intro') || (overlay && !overlay.hidden);
 
   addEventListener('keydown', (e) => {
-    if (blocked() || typing(document.activeElement) || e.altKey || e.ctrlKey || e.metaKey) return;
+    if (e.defaultPrevented || blocked() || typing(document.activeElement) || e.altKey || e.ctrlKey || e.metaKey) return;
     const inList = document.activeElement?.closest?.('[data-keynav]');
     const key = e.key;
 
@@ -71,8 +72,13 @@ export function initKeyboardNav(router) {
       else setCursor(cursor + step, { focus: true, announce: true });
     } else if (key === 'ArrowRight') {
       if (!inList && enterList()) e.preventDefault();
-    } else if (key === 'ArrowLeft' || key === 'Escape') {
+    } else if (key === 'ArrowLeft') {
       if (inList) { e.preventDefault(); setCursor(cursor, { focus: true }); }
+    } else if (key === 'Escape') {
+      e.preventDefault();
+      if (inList || document.activeElement?.closest?.('main')) setCursor(cursor, { focus: true });
+      else if (router.current !== 'profile') location.hash = 'profile';
+      else location.hash = 'title';
     } else if ((key === 'Enter' || key === ' ') && !inList && !document.activeElement?.matches('button, a, summary')) {
       e.preventDefault();
       openCursor();
