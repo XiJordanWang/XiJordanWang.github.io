@@ -1,6 +1,6 @@
-/* Main menu skin, matching the title screen: pixel-art backdrop, glassy windows and blue highlight bars. */
+/* Main menu skin, matching the title screen: picture backdrop, glassy windows and blue highlight bars. */
 .backdrop { position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none }
-.backdrop img { width: 100%; height: 100%; object-fit: cover; object-position: 58% 22%; image-rendering: pixelated; filter: saturate(.9) brightness(.6) }
+.backdrop img { width: 100%; height: 100%; object-fit: cover; object-position: 58% 0%; filter: saturate(.9) brightness(.6) }
 .backdrop::after { content: ""; position: absolute; inset: 0;
   background: linear-gradient(90deg, rgba(7,11,30,.5) 0%, rgba(7,11,30,.78) 45%, rgba(7,11,30,.9) 100%) }
 #stars { opacity: .35 }

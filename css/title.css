@@ -1,4 +1,4 @@
-/* Title screen: pixel-art key visual, falling feathers, name and role, Press Start and a right-hand menu. */
+/* Title screen: key visual, falling feathers, name and role, Press Start and a right-hand menu. */
 #title { display: none }
 html.intro #title { display: block }
 html.intro .game { visibility: hidden }
@@ -7,9 +7,9 @@ html.intro .game { visibility: hidden }
 #title.out { opacity: 0; pointer-events: none }
 #title > * { position: absolute }
 
-/* key visual: a slow push-in on the pixel-art picture */
+/* key visual: a slow push-in on the picture */
 .t-bg { inset: 0; overflow: hidden }
-.t-bg img { width: 100%; height: 100%; object-fit: cover; object-position: 58% 22%; image-rendering: pixelated; transform-origin: 58% 30%;
+.t-bg img { width: 100%; height: 100%; object-fit: cover; object-position: 58% 0%; transform-origin: 58% 20%;
   animation: tIn 1.6s ease-out both, tPush 40s 1.6s ease-in-out infinite alternate }
 @keyframes tIn { from { opacity: 0; transform: scale(1.08); filter: brightness(2.2) } to { opacity: 1; transform: none; filter: none } }
 @keyframes tPush { to { transform: scale(1.07) translateX(-1%) } }

@@ -6,7 +6,7 @@ The online CV of Xi (Jordan) Wang, AI & Software Engineer, built as a retro RPG 
 
 ## What's inside
 
-- **Title screen:** Press Start, then a New Game / Continue / Load Save menu, over a pixel-art key visual with falling feathers. It plays once per browser session. Links such as `#projects` skip it, and `#title` replays it.
+- **Title screen:** Press Start, then a New Game / Continue / Load Save menu, over a full-screen key visual with falling feathers. It plays once per browser session. Links such as `#projects` skip it, and `#title` replays it.
 - **Status:** profile, live MSc progress bar, highlight skills, and a LIMIT gauge with a coding animation.
 - **Quests:** portfolio projects, with two in-browser demos:
   - a telemetry stream with rolling z-score anomaly detection;
@@ -20,7 +20,7 @@ All demo data is fictional.
 Plain HTML, CSS and JavaScript (ES modules). There are no frameworks, build step or dependencies, apart from Google Fonts. It is hosted on GitHub Pages.
 
 Accessibility:
-- Full keyboard control, game style: ↑ ↓ to move the menu cursor, Enter to open, → to step into a list, ← or Esc to step back, 1–6 to jump to a screen.
+- Full keyboard control, game style: ↑ ↓ to move the menu cursor, Enter to open, → to step into a list, ← or Esc to step back (Esc again returns to Status, then to the title screen), 1–6 to jump to a screen.
 - `prefers-reduced-motion` replaces the animations with still images.
 - The layout fits a laptop screen without page scrolling, and stacks on phones.
 
